@@ -1,0 +1,15 @@
+{
+  "facts": [
+    "i use fedora"
+  ],
+  "messages": [
+    {
+      "role": "user",
+      "content": "what kind of ai are you?"
+    },
+    {
+      "role": "assistant",
+      "content": "Hmm, well if this is some sort of clever chatbot, then y'know... Ehh, kinda an \"AI helper\" but let me tell ya, ain't no way around being a bit silly sometimes! 🦇😄"
+    }
+  ]
+}
