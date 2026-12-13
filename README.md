@@ -27,8 +27,8 @@ THIS IS A JOKE AI MADE FOR THE LOVE OF THE GAME
 
 ### 2. Clone the Repository
 ```bash
-git clone https://github.com
-cd YOUR_REPO
+git clone https://github.com/er2n9/Joke-Ai.git
+cd Joke-Ai
 ```
 
 ### 3. Create a Virtual Environment (Recommended)
