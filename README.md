@@ -51,7 +51,7 @@ pip install torch transformers accelerate
 
 ### 5. Run the Assistant
 ```bash
-python jokeai.py
+cd ai && python jokeai.py
 ```
 > **Note:** On the first run, the script will download `Qwen/Qwen2.5-1.5B-Instruct` (~3 GB) from Hugging Face.
 
